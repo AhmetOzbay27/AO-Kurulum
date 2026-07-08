@@ -1,0 +1,3 @@
+[PASS] Legacy ThemeMode fallback is Dark.
+[PASS] Legacy ThemeTokenOverrides preserved.
+[PASS] Default Dark/Light variant separation verified.

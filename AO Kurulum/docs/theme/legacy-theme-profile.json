@@ -1,0 +1,8 @@
+{
+  "ThemeName": "Default",
+  "EnableCustomCss": true,
+  "CustomCss": ".btn{}",
+  "ThemeTokenOverrides": {
+    "text.accent": "#FF4B8BFF"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Cyberpunk Neon",
+  "description": "Yüksek enerji, neon tonlar ve yoğun efekt paketi.",
+  "version": "1.1",
+  "slideEffect": "SlideLeft",
+  "componentMode": "Full",
+  "gaming": {
+    "themeName": "Cyberpunk Neon",
+    "dynamicBackground": {
+      "enableVideoBackground": true,
+      "videoPath": "",
+      "enableParallax": true,
+      "parallaxStrength": 8
+    },
+    "particles": {
+      "enabled": true,
+      "preset": "CyberCodeRain",
+      "density": 90
+    },
+    "audio": {
+      "enableUiSound": true,
+      "hoverSoundPath": "",
+      "clickSoundPath": "",
+      "completeSoundPath": ""
+    },
+    "hardwareRequirement": {
+      "enabled": true,
+      "minCpuLogicalCores": 4,
+      "minRamGb": 8,
+      "minGpuDedicatedMb": 2048
+    },
+    "miniGame": {
+      "enabled": true,
+      "startPercent": 10,
+      "endPercent": 90,
+      "gameType": "Flappy"
+    },
+    "discordPresence": {
+      "enabled": true,
+      "applicationId": "",
+      "pluginPath": "",
+      "statusTemplate": "{PackageName} kuruluyor (%{Progress})"
+    },
+    "elementCustomizations": [
+      { "elementKey": "StartButton", "displayText": "BAŞLAT", "foreground": "#FFFFFFFF", "fontFamily": "Segoe UI Black", "fontSize": 13 },
+      { "elementKey": "CancelButton", "displayText": "İPTAL", "foreground": "#FFEAF7FF", "fontFamily": "Segoe UI Semibold", "fontSize": 12 },
+      { "elementKey": "BrowseButton", "displayText": "GÖZAT", "foreground": "#FFFFFFFF", "fontFamily": "Segoe UI Semibold", "fontSize": 11 },
+      { "elementKey": "InstallPathText", "displayText": "KURULUM YOLU", "foreground": "#FFD5F7FF", "fontFamily": "Segoe UI Semibold", "fontSize": 12 },
+      { "elementKey": "ProgressPercentText", "displayText": "100%", "foreground": "#FF00F4FF", "fontFamily": "Segoe UI Bold", "fontSize": 12 },
+      { "elementKey": "CurrentFileText", "displayText": "GEÇERLİ DOSYA", "foreground": "#FFD9F5FF", "fontFamily": "Segoe UI Semibold", "fontSize": 12 }
+    ]
+  }
+}

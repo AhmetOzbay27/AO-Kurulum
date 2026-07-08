@@ -1,0 +1,31 @@
+name: Theme Quality Gate
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  theme-quality:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Restore
+        run: dotnet restore "AO Kurulum.sln"
+
+      - name: Build
+        run: dotnet build "AO Kurulum.sln" --configuration Release --no-restore
+
+      - name: Theme Audit
+        run: dotnet run --project "tools/ThemeAuditCli/ThemeAuditCli.csproj" -- --max-errors 0 --max-warnings 0
+
+      - name: Theme Regression
+        run: dotnet run --project "tools/ThemeRegressionCli/ThemeRegressionCli.csproj"

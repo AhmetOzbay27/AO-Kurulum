@@ -1,0 +1,54 @@
+
+Axion MU Setup Project - Version History
+========================================
+
+📁 Project Name: AxionMUSetup
+📅 Date: 2025-07-03
+
+----------------------------------------
+🔹 Version 1.6 - Repository Hygiene and Version Tracking
+- Git repository initialized at the workspace root so changes can be tracked reliably.
+- Generated build outputs are now ignored consistently across root and project-level `.gitignore` files.
+- `installer-config.json` now stores the current tracked setup version in `Branding.Version`.
+- `VERSIONING.md` added to define the versioning source of truth for future agents.
+
+----------------------------------------
+🔹 Version 1.0 - Initial Setup
+- Basic WPF installer created (MainWindow.xaml / MainWindow.xaml.cs)
+- Embedded background music enabled (.wav stream)
+- Manual folder selection implemented
+- ZIP extraction with progress bar and file listing
+- Axion Mu.exe launcher execution after install
+
+----------------------------------------
+🔹 Version 1.1 - Shortcut Creation
+- Desktop shortcut generation (Axion Mu.lnk) added
+- Uses IWshRuntimeLibrary to create .lnk pointing to Axion Mu.exe
+
+----------------------------------------
+🔹 Version 1.2 - Installation Complete UI
+- Added completion panel visibility toggle
+- Setup UI polish and text alignment
+
+----------------------------------------
+🔹 Version 1.3 - English Language Conversion
+- All Turkish strings converted to English
+- MainWindow.xaml and MainWindow.xaml.cs updated for full localization
+
+----------------------------------------
+🔹 Version 1.4 - Uninstaller Integration
+- Created Uninstaller_English.cs as a separate console app
+- Designed to delete both install folder and desktop shortcut
+- Included in AxionMU.zip and extracted alongside main files
+
+----------------------------------------
+🔹 Version 1.5 - Administrator Elevation
+- Added app.manifest to request requireAdministrator rights
+- Now supports writing to C:\Program Files (x86) without access errors
+
+----------------------------------------
+🧩 Optional Tasks Planned:
+- Create uninstall registry key (for Add/Remove Programs)
+- Full skin/styling of WPF interface
+- Language toggle or localization support
+

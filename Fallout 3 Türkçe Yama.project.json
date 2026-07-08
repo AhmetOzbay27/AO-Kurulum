@@ -1,0 +1,457 @@
+{
+  "PackageName": "Fallout 3 T\u00FCrk\u00E7e Yama",
+  "GameExecutableName": "Fallout3.exe",
+  "PreferredInstallPath": "",
+  "WarnWhenExecutableMissing": true,
+  "GameSourceDirectory": "",
+  "DocumentsSourceDirectory": "",
+  "GamePayloadZipPath": "Resources\\GameFiles.zip",
+  "DocumentsPayloadZipPath": "Resources\\DocumentsFiles.zip",
+  "BackgroundImagePath": "Resources\\Arka Plan.png",
+  "MusicFilePath": "Resources\\Fallout 3 Soundtrack  Main Theme.mp3",
+  "Layout": {
+    "WindowWidth": 1600,
+    "WindowHeight": 1080,
+    "BackgroundImage": {
+      "Left": 520,
+      "Top": 50,
+      "Width": 660,
+      "Height": 960,
+      "FontSize": 17,
+      "FontFamily": "Segoe UI",
+      "ZIndex": 1,
+      "IsLocked": false,
+      "IsVisible": true
+    },
+    "BackgroundCrop": {
+      "Enabled": false,
+      "X": 0,
+      "Y": 0,
+      "Width": 0,
+      "Height": 0,
+      "RotationAngle": 0
+    },
+    "InstallPathText": {
+      "Left": 720,
+      "Top": 620,
+      "Width": 230,
+      "Height": 30,
+      "FontSize": 17,
+      "FontFamily": "ROG Fonts",
+      "ZIndex": 2,
+      "IsLocked": false,
+      "IsVisible": true
+    },
+    "ComponentModeCombo": {
+      "Left": 740,
+      "Top": 570,
+      "Width": 170,
+      "Height": 28,
+      "FontSize": 17,
+      "FontFamily": "ROG Fonts",
+      "ZIndex": 2,
+      "IsLocked": false,
+      "IsVisible": true
+    },
+    "BrowseButton": {
+      "Left": 790,
+      "Top": 660,
+      "Width": 87.00000000000011,
+      "Height": 40,
+      "FontSize": 17,
+      "FontFamily": "ROG Fonts",
+      "ZIndex": 3,
+      "IsLocked": false,
+      "IsVisible": true
+    },
+    "StartButton": {
+      "Left": 993.6185819070904,
+      "Top": 610,
+      "Width": 150,
+      "Height": 50,
+      "FontSize": 17,
+      "FontFamily": "ROG Fonts",
+      "ZIndex": 4,
+      "IsLocked": false,
+      "IsVisible": true
+    },
+    "CancelButton": {
+      "Left": 560,
+      "Top": 610,
+      "Width": 140,
+      "Height": 50,
+      "FontSize": 17,
+      "FontFamily": "ROG Fonts",
+      "ZIndex": 5,
+      "IsLocked": false,
+      "IsVisible": true
+    },
+    "ProgressBar": {
+      "Left": 720,
+      "Top": 760,
+      "Width": 240,
+      "Height": 23.565186174463292,
+      "FontSize": 17,
+      "FontFamily": "ROG Fonts",
+      "ZIndex": 6,
+      "IsLocked": false,
+      "IsVisible": true
+    },
+    "ProgressPercentText": {
+      "Left": 790,
+      "Top": 710,
+      "Width": 90,
+      "Height": 29.684601113172448,
+      "FontSize": 17,
+      "FontFamily": "ROG Fonts",
+      "ZIndex": 7,
+      "IsLocked": false,
+      "IsVisible": true
+    },
+    "CurrentFileText": {
+      "Left": 690,
+      "Top": 810,
+      "Width": 283.6185819070904,
+      "Height": 29.684601113172334,
+      "FontSize": 17,
+      "FontFamily": "ROG Fonts",
+      "ZIndex": 8,
+      "IsLocked": false,
+      "IsVisible": true
+    }
+  },
+  "Branding": {
+    "ProductName": "Fallout 3 T\u00FCrk\u00E7e Yama",
+    "CompanyName": "Ahmet \u00D6zbay",
+    "FileDescription": "",
+    "Version": "1.0.0.0",
+    "IconPath": "D:\\AO Kurulum Program\u0131\\\u0130\u00E7erikler\\Launcher.png",
+    "RcEditPath": ""
+  },
+  "Signing": {
+    "EnableSigning": false,
+    "SignToolPath": "",
+    "CertificatePfxPath": "",
+    "CertificatePassword": "",
+    "TimestampUrl": "http://timestamp.digicert.com"
+  },
+  "Splash": {
+    "Enabled": true,
+    "ImagePath": "Resources\\Fallout-3-Simge-256x256.png",
+    "DurationMs": 2000
+  },
+  "Slides": {
+    "Enabled": true,
+    "IntervalMs": 4000,
+    "ImagePaths": [
+      "Resources\\background.jpg",
+      "Resources\\Fallout-3-131021.webp"
+    ],
+    "Opacity": 1,
+    "DisplayMode": "Fullscreen",
+    "CustomWidth": 1920,
+    "CustomHeight": 1080,
+    "Effect": "None"
+  },
+  "FileFilters": {
+    "Enabled": false,
+    "IncludePatterns": [],
+    "ExcludePatterns": []
+  },
+  "Preflight": {
+    "Enabled": true,
+    "CheckWritePermission": true,
+    "CheckDiskSpace": true,
+    "MinFreeDiskBytes": 2147483648,
+    "CheckTargetExecutable": true,
+    "CheckDependencies": true,
+    "Dependencies": [
+      {
+        "Name": ".NET Runtime 8",
+        "Type": "RegistryValueExists",
+        "RegistryPath": "SOFTWARE\\dotnet\\Setup\\InstalledVersions\\x64\\sharedfx\\Microsoft.WindowsDesktop.App",
+        "RegistryValueName": "8.0.0",
+        "FilePath": "",
+        "MinVersion": "",
+        "DownloadUrl": "https://dotnet.microsoft.com/download",
+        "AutoInstall": false,
+        "InstallerPath": "",
+        "InstallerArguments": "/quiet /norestart",
+        "IsRequired": true
+      },
+      {
+        "Name": "Visual C\u002B\u002B Redistributable",
+        "Type": "RegistryKeyExists",
+        "RegistryPath": "SOFTWARE\\Microsoft\\VisualStudio\\14.0\\VC\\Runtimes\\x64",
+        "RegistryValueName": "",
+        "FilePath": "",
+        "MinVersion": "",
+        "DownloadUrl": "https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist",
+        "AutoInstall": false,
+        "InstallerPath": "",
+        "InstallerArguments": "/quiet /norestart",
+        "IsRequired": true
+      },
+      {
+        "Name": "Java Runtime",
+        "Type": "RegistryKeyExists",
+        "RegistryPath": "SOFTWARE\\JavaSoft\\Java Runtime Environment",
+        "RegistryValueName": "",
+        "FilePath": "",
+        "MinVersion": "",
+        "DownloadUrl": "https://www.java.com/download",
+        "AutoInstall": false,
+        "InstallerPath": "",
+        "InstallerArguments": "/quiet /norestart",
+        "IsRequired": true
+      }
+    ]
+  },
+  "Product": {
+    "PublisherName": "",
+    "SupportUrl": "",
+    "ApplicationIconPath": "D:\\AO Kurulum Program\u0131\\\u0130\u00E7erikler\\Launcher.png",
+    "Architecture": "x64",
+    "CompressionAlgorithm": "Deflate",
+    "CompressionPreset": "Normal",
+    "ExternalCompressorPath": "",
+    "ZstdCompressorPath": "",
+    "SplitPartSizeMb": 0,
+    "WixToolsetBinPath": "",
+    "MsixToolPath": "",
+    "AppVToolPath": ""
+  },
+  "Ui": {
+    "Language": "tr",
+    "WelcomeTitle": "Ho\u015F Geldiniz",
+    "WelcomeDescription": "Kurulum sihirbaz\u0131na ho\u015F geldiniz.",
+    "EulaRtfPath": "D:\\\u00C7eviri Dosyalar\u0131\\Fallout 3 T\u00FCrk\u00E7e Yama\\Oyun Klas\u00F6r\u00FCne At\u0131n\u0131z\\Lisans.rtf",
+    "RequireEulaAcceptance": true,
+    "LaunchAppAfterInstallDefault": true,
+    "OpenReadmeAfterInstallDefault": true,
+    "ReadmePath": "D:\\\u00C7eviri Dosyalar\u0131\\Fallout 3 T\u00FCrk\u00E7e Yama\\Oyun Klas\u00F6r\u00FCne At\u0131n\u0131z\\Lisans.rtf",
+    "ButtonTextOverrides": {}
+  },
+  "InstallBehavior": {
+    "ComponentMode": "Custom",
+    "FileConflictPolicy": "Overwrite"
+  },
+  "Integration": {
+    "CreateDesktopShortcut": true,
+    "CreateStartMenuShortcut": true,
+    "AddToPath": false,
+    "RegisterUninstallEntry": true,
+    "RegistryEntries": [],
+    "EnvironmentVariables": []
+  },
+  "Outputs": {
+    "Targets": [
+      {
+        "Type": "EXE",
+        "Enabled": true
+      },
+      {
+        "Type": "MSI",
+        "Enabled": false
+      },
+      {
+        "Type": "MSIX",
+        "Enabled": false
+      },
+      {
+        "Type": "APPV",
+        "Enabled": false
+      }
+    ]
+  },
+  "Scripting": {
+    "Engine": "CSharp",
+    "RuntimePath": "dotnet",
+    "Hooks": []
+  },
+  "Services": {
+    "Actions": []
+  },
+  "Cloud": {
+    "Enabled": false,
+    "Provider": "AWS",
+    "Files": []
+  },
+  "Updater": {
+    "Enabled": false,
+    "FeedUrl": "",
+    "CheckOnStartup": true
+  },
+  "CiCd": {
+    "EnableGitHubActions": false,
+    "EnableJenkins": false,
+    "EnableAzureDevOps": false
+  },
+  "Plugins": {
+    "Enabled": false,
+    "PluginPaths": []
+  },
+  "Localization": {
+    "EnableMultiLanguage": true,
+    "SupportedLanguages": [
+      "tr",
+      "en",
+      "de",
+      "fr",
+      "es",
+      "it",
+      "pt",
+      "nl",
+      "pl",
+      "cs",
+      "sk",
+      "sl",
+      "hu",
+      "ro",
+      "bg",
+      "hr",
+      "sr",
+      "bs",
+      "mk",
+      "el",
+      "ru",
+      "uk",
+      "be",
+      "lt",
+      "lv",
+      "et",
+      "fi",
+      "sv",
+      "no",
+      "da",
+      "is",
+      "ga",
+      "mt",
+      "sq",
+      "hy",
+      "ka",
+      "az",
+      "kk",
+      "uz",
+      "ky",
+      "zh-CN",
+      "zh-TW",
+      "ja",
+      "ko",
+      "vi",
+      "th",
+      "id",
+      "ms",
+      "hi",
+      "bn",
+      "ur",
+      "fa",
+      "ar"
+    ]
+  },
+  "Gaming": {
+    "ThemeName": "Default",
+    "ThemeAssets": {
+      "ThemePackagePath": "",
+      "FontPackagePath": "",
+      "SkinPackagePath": "",
+      "EffectPackagePath": "",
+      "AudioPackagePath": ""
+    },
+    "DynamicBackground": {
+      "EnableVideoBackground": false,
+      "VideoPath": "",
+      "EnableParallax": false,
+      "ParallaxStrength": 6
+    },
+    "Particles": {
+      "Enabled": false,
+      "Preset": "None",
+      "Density": 60
+    },
+    "Audio": {
+      "EnableUiSound": false,
+      "HoverSoundPath": "",
+      "ClickSoundPath": "",
+      "CompleteSoundPath": ""
+    },
+    "RightClickDesigner": {
+      "Enabled": true,
+      "AllowButtonVisualSwap": true,
+      "AllowActionAssign": true,
+      "AllowLabelStyleEdit": true
+    },
+    "HardwareRequirement": {
+      "Enabled": false,
+      "MinCpuLogicalCores": 4,
+      "MinRamGb": 8,
+      "MinGpuDedicatedMb": 2048
+    },
+    "MiniGame": {
+      "Enabled": false,
+      "StartPercent": 10,
+      "EndPercent": 90,
+      "GameType": "Flappy"
+    },
+    "DiscordPresence": {
+      "Enabled": false,
+      "ApplicationId": "",
+      "PluginPath": "",
+      "StatusTemplate": "{PackageName} kuruluyor (%{Progress})"
+    },
+    "ElementCustomizations": [
+      {
+        "ElementKey": "CancelButton",
+        "DisplayText": "",
+        "NormalVisualPath": "",
+        "HoverVisualPath": "",
+        "ClickVisualPath": "",
+        "ActionType": "None",
+        "ActionPayload": "",
+        "FontFamily": "",
+        "FontSize": null,
+        "Foreground": "",
+        "Shadow": ""
+      },
+      {
+        "ElementKey": "ComponentModeCombo",
+        "DisplayText": "",
+        "NormalVisualPath": "",
+        "HoverVisualPath": "",
+        "ClickVisualPath": "",
+        "ActionType": "None",
+        "ActionPayload": "",
+        "FontFamily": "",
+        "FontSize": null,
+        "Foreground": "",
+        "Shadow": ""
+      },
+      {
+        "ElementKey": "BackgroundImage",
+        "DisplayText": "",
+        "NormalVisualPath": "",
+        "HoverVisualPath": "",
+        "ClickVisualPath": "",
+        "ActionType": "None",
+        "ActionPayload": "",
+        "FontFamily": "",
+        "FontSize": null,
+        "Foreground": "",
+        "Shadow": ""
+      },
+      {
+        "ElementKey": "StartButton",
+        "DisplayText": "Ba\u015Flat",
+        "NormalVisualPath": "",
+        "HoverVisualPath": "",
+        "ClickVisualPath": "",
+        "ActionType": "None",
+        "ActionPayload": "",
+        "FontFamily": "",
+        "FontSize": null,
+        "Foreground": "",
+        "Shadow": ""
+      }
+    ]
+  }
+}

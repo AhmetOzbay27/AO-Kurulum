@@ -1,0 +1,15 @@
+{
+  "PackageName": "Fallout 3 T\u00FCrk\u00E7e Yama Setup",
+  "GameExecutableName": "Fallout3.exe",
+  "PreferredInstallPath": "",
+  "WarnWhenExecutableMissing": true,
+  "GameSourceDirectory": "",
+  "DocumentsSourceDirectory": "",
+  "GamePayloadZipPath": "Resources\\GameFiles.zip",
+  "DocumentsPayloadZipPath": "Resources\\DocumentsFiles.zip",
+  "BackgroundImagePath": "Resources\\Arka Plan.png",
+  "MusicFilePath": "Resources\\Fallout 3 Soundtrack  Main Theme.mp3",
+  "Branding": {
+    "Version": "1.0.0.0"
+  }
+}

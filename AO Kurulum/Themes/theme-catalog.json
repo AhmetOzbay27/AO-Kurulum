@@ -1,0 +1,95 @@
+{
+  "Version": 1,
+  "Themes": {
+    "Default": {
+      "Name": "Default",
+      "DisplayName": "Varsayilan",
+      "Description": "Dengeli varsayilan tema",
+      "Variants": {
+        "Dark": {
+          "Mode": "Dark",
+          "Tokens": {
+            "button.secondary.background": "#CC1F2733",
+            "button.secondary.border": "#6686A7C8",
+            "button.primary.background": "#E83262B8",
+            "button.primary.border": "#FF65A0FF",
+            "button.common.foreground": "#FFFFFFFF",
+            "surface.input.background": "#CC111821",
+            "surface.input.border": "#5D79A4D0",
+            "text.input": "#FFFFFFFF",
+            "text.primary": "#FFF2F8FF",
+            "text.muted": "#FFC6D5EA",
+            "text.accent": "#FFDDEBFF",
+            "status.success": "#FF52F38F",
+            "status.warning": "#FFEAB308",
+            "status.error": "#FFFF6A00"
+          }
+        },
+        "Light": {
+          "Mode": "Light",
+          "Tokens": {
+            "button.secondary.background": "#FFF2F6FA",
+            "button.secondary.border": "#FFB7C7D8",
+            "button.primary.background": "#FF78A6F6",
+            "button.primary.border": "#FF4B84D9",
+            "button.common.foreground": "#FF102030",
+            "surface.input.background": "#FFF8FBFF",
+            "surface.input.border": "#FFB7C7D8",
+            "text.input": "#FF13212F",
+            "text.primary": "#FF1B2633",
+            "text.muted": "#FF4C6278",
+            "text.accent": "#FF2B6DD2",
+            "status.success": "#FF1A9A5F",
+            "status.warning": "#FFA77700",
+            "status.error": "#FFBE2D2D"
+          }
+        }
+      }
+    },
+    "Cyberpunk": {
+      "Name": "Cyberpunk",
+      "DisplayName": "Cyberpunk Neon",
+      "Description": "Neon mavi vurgu",
+      "Variants": {
+        "Dark": {
+          "Mode": "Dark",
+          "Tokens": {
+            "button.secondary.background": "#66101830",
+            "button.secondary.border": "#FF00E5FF",
+            "button.primary.background": "#CC004A6D",
+            "button.primary.border": "#FF7FF8FF",
+            "button.common.foreground": "#FFFFFFFF",
+            "surface.input.background": "#AA0A111F",
+            "surface.input.border": "#CC00DFFF",
+            "text.input": "#FFE9FCFF",
+            "text.primary": "#FFEBFBFF",
+            "text.muted": "#FFA1C6D8",
+            "text.accent": "#FF00F4FF",
+            "status.success": "#FF33F3A5",
+            "status.warning": "#FFFFD166",
+            "status.error": "#FFFF5B8A"
+          }
+        },
+        "Light": {
+          "Mode": "Light",
+          "Tokens": {
+            "button.secondary.background": "#FFE8F5FF",
+            "button.secondary.border": "#FF66D9FF",
+            "button.primary.background": "#FF78C6F0",
+            "button.primary.border": "#FF3A9FD9",
+            "button.common.foreground": "#FF082033",
+            "surface.input.background": "#FFF4FBFF",
+            "surface.input.border": "#FF9BDCF8",
+            "text.input": "#FF0E2433",
+            "text.primary": "#FF163041",
+            "text.muted": "#FF44667D",
+            "text.accent": "#FF008AB8",
+            "status.success": "#FF157A57",
+            "status.warning": "#FFBA8C00",
+            "status.error": "#FFC43A6B"
+          }
+        }
+      }
+    }
+  }
+}

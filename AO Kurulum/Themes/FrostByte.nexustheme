@@ -1,0 +1,53 @@
+{
+  "name": "Frost Byte",
+  "description": "Buz mavisi, yüksek kontrast ve net tipografi odaklı modern tema.",
+  "version": "1.0",
+  "slideEffect": "SlideRight",
+  "componentMode": "Full",
+  "gaming": {
+    "themeName": "Frost Byte",
+    "dynamicBackground": {
+      "enableVideoBackground": false,
+      "videoPath": "",
+      "enableParallax": true,
+      "parallaxStrength": 6
+    },
+    "particles": {
+      "enabled": true,
+      "preset": "Snow",
+      "density": 60
+    },
+    "audio": {
+      "enableUiSound": true,
+      "hoverSoundPath": "",
+      "clickSoundPath": "",
+      "completeSoundPath": ""
+    },
+    "hardwareRequirement": {
+      "enabled": false,
+      "minCpuLogicalCores": 4,
+      "minRamGb": 8,
+      "minGpuDedicatedMb": 2048
+    },
+    "miniGame": {
+      "enabled": false,
+      "startPercent": 10,
+      "endPercent": 90,
+      "gameType": "Flappy"
+    },
+    "discordPresence": {
+      "enabled": true,
+      "applicationId": "",
+      "pluginPath": "",
+      "statusTemplate": "{PackageName} kuruluyor (%{Progress})"
+    },
+    "elementCustomizations": [
+      { "elementKey": "StartButton", "displayText": "BAŞLAT", "foreground": "#FFFFFFFF", "fontFamily": "Segoe UI Semibold", "fontSize": 13 },
+      { "elementKey": "CancelButton", "displayText": "İPTAL", "foreground": "#FFEAF8FF", "fontFamily": "Segoe UI Semibold", "fontSize": 12 },
+      { "elementKey": "BrowseButton", "displayText": "GÖZAT", "foreground": "#FFEAF8FF", "fontFamily": "Segoe UI", "fontSize": 10.5 },
+      { "elementKey": "InstallPathText", "displayText": "KURULUM YOLU", "foreground": "#FFEAF8FF", "fontFamily": "Segoe UI", "fontSize": 12 },
+      { "elementKey": "ProgressPercentText", "displayText": "100%", "foreground": "#FFBAE8FF", "fontFamily": "Segoe UI Bold", "fontSize": 12 },
+      { "elementKey": "CurrentFileText", "displayText": "GEÇERLİ DOSYA", "foreground": "#FFEAF8FF", "fontFamily": "Segoe UI", "fontSize": 12 }
+    ]
+  }
+}

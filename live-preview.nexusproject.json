@@ -1,0 +1,542 @@
+{
+  "PackageName": "Fallout 3 T\u00FCrk\u00E7e Yama",
+  "GameExecutableName": "Fallout3.exe",
+  "PreferredInstallPath": "D:\\AO Kurulum Program\u0131",
+  "WarnWhenExecutableMissing": true,
+  "GameSourceDirectory": "D:\\\u00C7eviri Dosyalar\u0131\\Fallout 3 T\u00FCrk\u00E7e Yama\\Oyun Klas\u00F6r\u00FCne At\u0131n\u0131z",
+  "DocumentsSourceDirectory": "D:\\\u00C7eviri Dosyalar\u0131\\Belgelerime At\u0131n\u0131z",
+  "GamePayloadZipPath": "Resources\\GameFiles.zip",
+  "DocumentsPayloadZipPath": "Resources\\DocumentsFiles.zip",
+  "BackgroundImagePath": "D:\\AO Kurulum Program\u0131\\\u0130\u00E7erikler\\Arka Plan.png",
+  "MusicFilePath": "D:\\AO Kurulum Program\u0131\\\u0130\u00E7erikler\\Fallout 3 Soundtrack  Main Theme.mp3",
+  "Layout": {
+    "WindowWidth": 1920,
+    "WindowHeight": 1080,
+    "BackgroundImage": {
+      "Left": 0.31881279484361624,
+      "Top": 0.0638423129006269,
+      "Width": 0.3645833333333333,
+      "Height": 0.875,
+      "FontSize": 20,
+      "FontFamily": "Segoe UI",
+      "AnchorPreset": "TopLeft",
+      "ZIndex": 1,
+      "IsLocked": false,
+      "IsVisible": true
+    },
+    "BackgroundStretchMode": "Fill",
+    "BackgroundCrop": {
+      "Enabled": false,
+      "X": 0,
+      "Y": 0,
+      "Width": 0,
+      "Height": 0,
+      "RotationAngle": 0
+    },
+    "InstallPathText": {
+      "Left": 0.432573048112746,
+      "Top": 0.6008793499376639,
+      "Width": 0.140625,
+      "Height": 0.05555555555555555,
+      "FontSize": 20,
+      "FontFamily": "Segoe UI",
+      "AnchorPreset": "TopLeft",
+      "ZIndex": 2,
+      "IsLocked": false,
+      "IsVisible": true
+    },
+    "ComponentModeCombo": {
+      "Left": 0.4594377948436162,
+      "Top": 0.7119904610487751,
+      "Width": 0.09375,
+      "Height": 0.025925925925925925,
+      "FontSize": 20,
+      "FontFamily": "Segoe UI",
+      "AnchorPreset": "TopLeft",
+      "ZIndex": 2,
+      "IsLocked": false,
+      "IsVisible": true
+    },
+    "BrowseButton": {
+      "Left": 0.4672502948436162,
+      "Top": 0.6656941647524788,
+      "Width": 0.078125,
+      "Height": 0.037037037037037035,
+      "FontSize": 20,
+      "FontFamily": "Segoe UI",
+      "AnchorPreset": "TopLeft",
+      "ZIndex": 4,
+      "IsLocked": false,
+      "IsVisible": true
+    },
+    "StartButton": {
+      "Left": 0.5896461281769496,
+      "Top": 0.6101386091969232,
+      "Width": 0.08333333333333333,
+      "Height": 0.05555555555555555,
+      "FontSize": 20,
+      "FontFamily": "Segoe UI",
+      "AnchorPreset": "TopLeft",
+      "ZIndex": 5,
+      "IsLocked": false,
+      "IsVisible": true
+    },
+    "CancelButton": {
+      "Left": 0.32922946151028293,
+      "Top": 0.6101386091969232,
+      "Width": 0.08335797456533137,
+      "Height": 0.05555555555555555,
+      "FontSize": 20,
+      "FontFamily": "Segoe UI",
+      "AnchorPreset": "TopLeft",
+      "ZIndex": 6,
+      "IsLocked": false,
+      "IsVisible": true
+    },
+    "ProgressBar": {
+      "Left": 0.42297946151028293,
+      "Top": 0.7768052758635899,
+      "Width": 0.15389164535138136,
+      "Height": 0.042420636337430206,
+      "FontSize": 20,
+      "FontFamily": "Segoe UI",
+      "AnchorPreset": "TopLeft",
+      "ZIndex": 7,
+      "IsLocked": false,
+      "IsVisible": true
+    },
+    "ProgressPercentText": {
+      "Left": 0.4594377948436162,
+      "Top": 0.7397682388265527,
+      "Width": 0.09375,
+      "Height": 0.037037037037037035,
+      "FontSize": 20,
+      "FontFamily": "Segoe UI",
+      "AnchorPreset": "TopLeft",
+      "ZIndex": 8,
+      "IsLocked": false,
+      "IsVisible": true
+    },
+    "CurrentFileText": {
+      "Left": 0.42297946151028293,
+      "Top": 0.7768052758635899,
+      "Width": 0.15625,
+      "Height": 0.046296296296296294,
+      "FontSize": 20,
+      "FontFamily": "Segoe UI",
+      "AnchorPreset": "TopLeft",
+      "ZIndex": 9,
+      "IsLocked": false,
+      "IsVisible": true
+    },
+    "DesignZoom": 0.5591854462978345
+  },
+  "Branding": {
+    "ProductName": "Fallout 3 T\u00FCrk\u00E7e Yama",
+    "CompanyName": "Ahmet \u00D6zbay",
+    "FileDescription": "",
+    "Version": "1.0.0.0",
+    "IconPath": "D:\\AO Kurulum Program\u0131\\\u0130\u00E7erikler\\Launcher.png",
+    "RcEditPath": ""
+  },
+  "Signing": {
+    "EnableSigning": false,
+    "SignToolPath": "",
+    "CertificatePfxPath": "",
+    "CertificatePassword": "",
+    "TimestampUrl": "http://timestamp.digicert.com"
+  },
+  "Splash": {
+    "Enabled": true,
+    "ImagePath": "D:\\AO Kurulum Program\u0131\\\u0130\u00E7erikler\\Fallout-3-Simge-256x256.png",
+    "DurationMs": 2000
+  },
+  "Slides": {
+    "Enabled": true,
+    "IntervalMs": 4000,
+    "ImagePaths": [
+      "D:\\AxionMUSetup_Example_Package\\\u0130\u00E7erikler\\background.jpg",
+      "D:\\AxionMUSetup_Example_Package\\\u0130\u00E7erikler\\Fallout-3-131021.webp",
+      "D:\\AO Kurulum Program\u0131\\\u0130\u00E7erikler\\background.jpg",
+      "D:\\AO Kurulum Program\u0131\\\u0130\u00E7erikler\\Fallout-3-131021.webp",
+      "D:\\AO Kurulum Program\u0131\\\u0130\u00E7erikler\\Gemini_Generated_Image_3r04983r04983r04.png"
+    ],
+    "Opacity": 1,
+    "DisplayMode": "Fullscreen",
+    "CustomWidth": 1920,
+    "CustomHeight": 1080,
+    "Effect": "SlideLeft"
+  },
+  "FileFilters": {
+    "Enabled": false,
+    "IncludePatterns": [],
+    "ExcludePatterns": []
+  },
+  "Preflight": {
+    "Enabled": true,
+    "CheckWritePermission": true,
+    "CheckDiskSpace": true,
+    "MinFreeDiskBytes": 2147483648,
+    "CheckTargetExecutable": true,
+    "CheckDependencies": true,
+    "Dependencies": [
+      {
+        "Name": ".NET Runtime 8",
+        "Type": "RegistryValueExists",
+        "RegistryPath": "SOFTWARE\\dotnet\\Setup\\InstalledVersions\\x64\\sharedfx\\Microsoft.WindowsDesktop.App",
+        "RegistryValueName": "8.0.0",
+        "FilePath": "",
+        "MinVersion": "",
+        "DownloadUrl": "https://dotnet.microsoft.com/download",
+        "AutoInstall": false,
+        "InstallerPath": "",
+        "InstallerArguments": "/quiet /norestart",
+        "IsRequired": true
+      },
+      {
+        "Name": "Visual C\u002B\u002B Redistributable",
+        "Type": "RegistryKeyExists",
+        "RegistryPath": "SOFTWARE\\Microsoft\\VisualStudio\\14.0\\VC\\Runtimes\\x64",
+        "RegistryValueName": "",
+        "FilePath": "",
+        "MinVersion": "",
+        "DownloadUrl": "https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist",
+        "AutoInstall": false,
+        "InstallerPath": "",
+        "InstallerArguments": "/quiet /norestart",
+        "IsRequired": true
+      },
+      {
+        "Name": "Java Runtime",
+        "Type": "RegistryKeyExists",
+        "RegistryPath": "SOFTWARE\\JavaSoft\\Java Runtime Environment",
+        "RegistryValueName": "",
+        "FilePath": "",
+        "MinVersion": "",
+        "DownloadUrl": "https://www.java.com/download",
+        "AutoInstall": false,
+        "InstallerPath": "",
+        "InstallerArguments": "/quiet /norestart",
+        "IsRequired": true
+      }
+    ]
+  },
+  "Product": {
+    "PublisherName": "",
+    "SupportUrl": "",
+    "ApplicationIconPath": "D:\\AO Kurulum Program\u0131\\\u0130\u00E7erikler\\Launcher.png",
+    "Architecture": "x64",
+    "CompressionAlgorithm": "Deflate",
+    "CompressionPreset": "Normal",
+    "ExternalCompressorPath": "",
+    "ZstdCompressorPath": "",
+    "SplitPartSizeMb": 0,
+    "WixToolsetBinPath": "",
+    "MsixToolPath": "",
+    "AppVToolPath": ""
+  },
+  "Ui": {
+    "Language": "tr",
+    "WelcomeTitle": "Ho\u015F Geldiniz",
+    "WelcomeDescription": "Kurulum sihirbaz\u0131na ho\u015F geldiniz.",
+    "EulaRtfPath": "",
+    "RequireEulaAcceptance": false,
+    "LaunchAppAfterInstallDefault": true,
+    "OpenReadmeAfterInstallDefault": false,
+    "ReadmePath": "",
+    "ButtonTextOverrides": {}
+  },
+  "InstallBehavior": {
+    "ComponentMode": "Full",
+    "FileConflictPolicy": "Overwrite"
+  },
+  "Integration": {
+    "CreateDesktopShortcut": true,
+    "CreateStartMenuShortcut": true,
+    "AddToPath": false,
+    "RegisterUninstallEntry": true,
+    "RegistryEntries": [],
+    "EnvironmentVariables": []
+  },
+  "Outputs": {
+    "Targets": [
+      {
+        "Type": "EXE",
+        "Enabled": true
+      },
+      {
+        "Type": "MSI",
+        "Enabled": false
+      },
+      {
+        "Type": "MSIX",
+        "Enabled": false
+      },
+      {
+        "Type": "APPV",
+        "Enabled": false
+      }
+    ]
+  },
+  "Scripting": {
+    "Engine": "CSharp",
+    "RuntimePath": "dotnet",
+    "Hooks": []
+  },
+  "Services": {
+    "Actions": []
+  },
+  "Cloud": {
+    "Enabled": false,
+    "Provider": "AWS",
+    "Files": []
+  },
+  "Updater": {
+    "Enabled": false,
+    "FeedUrl": "",
+    "CheckOnStartup": true
+  },
+  "CiCd": {
+    "EnableGitHubActions": false,
+    "EnableJenkins": false,
+    "EnableAzureDevOps": false
+  },
+  "Plugins": {
+    "Enabled": false,
+    "PluginPaths": []
+  },
+  "Localization": {
+    "EnableMultiLanguage": true,
+    "SupportedLanguages": [
+      "tr",
+      "en",
+      "de",
+      "fr",
+      "es",
+      "it",
+      "pt",
+      "nl",
+      "pl",
+      "cs",
+      "sk",
+      "sl",
+      "hu",
+      "ro",
+      "bg",
+      "hr",
+      "sr",
+      "bs",
+      "mk",
+      "el",
+      "ru",
+      "uk",
+      "be",
+      "lt",
+      "lv",
+      "et",
+      "fi",
+      "sv",
+      "no",
+      "da",
+      "is",
+      "ga",
+      "mt",
+      "sq",
+      "hy",
+      "ka",
+      "az",
+      "kk",
+      "uz",
+      "ky",
+      "zh-CN",
+      "zh-TW",
+      "ja",
+      "ko",
+      "vi",
+      "th",
+      "id",
+      "ms",
+      "hi",
+      "bn",
+      "ur",
+      "fa",
+      "ar"
+    ]
+  },
+  "Gaming": {
+    "ThemeName": "Cyberpunk Neon",
+    "ThemeOpacity": 1,
+    "EnableCustomCss": false,
+    "CustomCss": "",
+    "ThemeAssets": {
+      "ThemePackagePath": "",
+      "FontPackagePath": "",
+      "SkinPackagePath": "",
+      "EffectPackagePath": "",
+      "AudioPackagePath": ""
+    },
+    "DynamicBackground": {
+      "EnableVideoBackground": true,
+      "VideoPath": "",
+      "EnableParallax": true,
+      "ParallaxStrength": 8
+    },
+    "Particles": {
+      "Enabled": true,
+      "Preset": "CyberCodeRain",
+      "Density": 90
+    },
+    "Audio": {
+      "EnableUiSound": true,
+      "HoverSoundPath": "",
+      "ClickSoundPath": "",
+      "CompleteSoundPath": ""
+    },
+    "RightClickDesigner": {
+      "Enabled": true,
+      "AllowButtonVisualSwap": true,
+      "AllowActionAssign": true,
+      "AllowLabelStyleEdit": true
+    },
+    "HardwareRequirement": {
+      "Enabled": true,
+      "MinCpuLogicalCores": 4,
+      "MinRamGb": 8,
+      "MinGpuDedicatedMb": 2048
+    },
+    "MiniGame": {
+      "Enabled": true,
+      "StartPercent": 10,
+      "EndPercent": 90,
+      "GameType": "Flappy"
+    },
+    "DiscordPresence": {
+      "Enabled": true,
+      "ApplicationId": "",
+      "PluginPath": "",
+      "StatusTemplate": "{PackageName} kuruluyor (%{Progress})"
+    },
+    "ElementCustomizations": [
+      {
+        "ElementKey": "StartButton",
+        "DisplayText": "BA\u015ELAT",
+        "NormalVisualPath": "",
+        "HoverVisualPath": "",
+        "ClickVisualPath": "",
+        "ActionType": "None",
+        "ActionPayload": "",
+        "FontFamily": "Segoe UI Black",
+        "FontSize": 13,
+        "Foreground": "#FFFFFFFF",
+        "Shadow": "",
+        "BackgroundOpacity": null,
+        "BorderOpacity": null,
+        "CornerRadius": null,
+        "ButtonBackground": "",
+        "ButtonBorder": "",
+        "ButtonEffect": "None",
+        "ButtonEffectAccent": ""
+      },
+      {
+        "ElementKey": "CancelButton",
+        "DisplayText": "\u0130PTAL",
+        "NormalVisualPath": "",
+        "HoverVisualPath": "",
+        "ClickVisualPath": "",
+        "ActionType": "None",
+        "ActionPayload": "",
+        "FontFamily": "Segoe UI Semibold",
+        "FontSize": 12,
+        "Foreground": "#FFEAF7FF",
+        "Shadow": "",
+        "BackgroundOpacity": null,
+        "BorderOpacity": null,
+        "CornerRadius": null,
+        "ButtonBackground": "",
+        "ButtonBorder": "",
+        "ButtonEffect": "None",
+        "ButtonEffectAccent": ""
+      },
+      {
+        "ElementKey": "BrowseButton",
+        "DisplayText": "G\u00D6ZAT",
+        "NormalVisualPath": "",
+        "HoverVisualPath": "",
+        "ClickVisualPath": "",
+        "ActionType": "None",
+        "ActionPayload": "",
+        "FontFamily": "Segoe UI Semibold",
+        "FontSize": 11,
+        "Foreground": "#FFFFFFFF",
+        "Shadow": "",
+        "BackgroundOpacity": null,
+        "BorderOpacity": null,
+        "CornerRadius": null,
+        "ButtonBackground": "",
+        "ButtonBorder": "",
+        "ButtonEffect": "None",
+        "ButtonEffectAccent": ""
+      },
+      {
+        "ElementKey": "InstallPathText",
+        "DisplayText": "KURULUM YOLU",
+        "NormalVisualPath": "",
+        "HoverVisualPath": "",
+        "ClickVisualPath": "",
+        "ActionType": "None",
+        "ActionPayload": "",
+        "FontFamily": "Segoe UI Semibold",
+        "FontSize": 12,
+        "Foreground": "#FFD5F7FF",
+        "Shadow": "",
+        "BackgroundOpacity": null,
+        "BorderOpacity": null,
+        "CornerRadius": null,
+        "ButtonBackground": "",
+        "ButtonBorder": "",
+        "ButtonEffect": "None",
+        "ButtonEffectAccent": ""
+      },
+      {
+        "ElementKey": "ProgressPercentText",
+        "DisplayText": "100%",
+        "NormalVisualPath": "",
+        "HoverVisualPath": "",
+        "ClickVisualPath": "",
+        "ActionType": "None",
+        "ActionPayload": "",
+        "FontFamily": "Segoe UI Bold",
+        "FontSize": 12,
+        "Foreground": "#FF00F4FF",
+        "Shadow": "",
+        "BackgroundOpacity": null,
+        "BorderOpacity": null,
+        "CornerRadius": null,
+        "ButtonBackground": "",
+        "ButtonBorder": "",
+        "ButtonEffect": "None",
+        "ButtonEffectAccent": ""
+      },
+      {
+        "ElementKey": "CurrentFileText",
+        "DisplayText": "GE\u00C7ERL\u0130 DOSYA",
+        "NormalVisualPath": "",
+        "HoverVisualPath": "",
+        "ClickVisualPath": "",
+        "ActionType": "None",
+        "ActionPayload": "",
+        "FontFamily": "Segoe UI Semibold",
+        "FontSize": 12,
+        "Foreground": "#FFD9F5FF",
+        "Shadow": "",
+        "BackgroundOpacity": null,
+        "BorderOpacity": null,
+        "CornerRadius": null,
+        "ButtonBackground": "",
+        "ButtonBorder": "",
+        "ButtonEffect": "None",
+        "ButtonEffectAccent": ""
+      }
+    ]
+  }
+}

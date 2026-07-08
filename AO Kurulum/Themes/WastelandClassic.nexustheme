@@ -1,0 +1,59 @@
+{
+  "name": "Wasteland Classic",
+  "description": "Fallout benzeri retro post-apokaliptik kurulum atmosferi.",
+  "version": "1.1",
+  "backgroundImagePath": "",
+  "slideEffect": "None",
+  "componentMode": "Full",
+  "ui": {
+    "welcomeTitle": "WELCOME TO THE WASTELAND, WANDERER.",
+    "welcomeDescription": "Prepare for the ultimate adventure experience.",
+    "language": "en"
+  },
+  "gaming": {
+    "themeName": "Wasteland Classic",
+    "dynamicBackground": {
+      "enableVideoBackground": false,
+      "videoPath": "",
+      "enableParallax": false,
+      "parallaxStrength": 2
+    },
+    "particles": {
+      "enabled": false,
+      "preset": "None",
+      "density": 0
+    },
+    "audio": {
+      "enableUiSound": true,
+      "hoverSoundPath": "",
+      "clickSoundPath": "",
+      "completeSoundPath": ""
+    },
+    "hardwareRequirement": {
+      "enabled": true,
+      "minCpuLogicalCores": 4,
+      "minRamGb": 8,
+      "minGpuDedicatedMb": 2048
+    },
+    "miniGame": {
+      "enabled": false,
+      "startPercent": 10,
+      "endPercent": 90,
+      "gameType": "Flappy"
+    },
+    "discordPresence": {
+      "enabled": false,
+      "applicationId": "",
+      "pluginPath": "",
+      "statusTemplate": "{PackageName} kuruluyor (%{Progress})"
+    },
+    "elementCustomizations": [
+      { "elementKey": "StartButton", "displayText": "BAŞLAT", "foreground": "#FFFFFFFF", "fontFamily": "Segoe UI Bold", "fontSize": 12.5 },
+      { "elementKey": "CancelButton", "displayText": "İPTAL", "foreground": "#FFFFE7B9", "fontFamily": "Segoe UI Semibold", "fontSize": 12 },
+      { "elementKey": "BrowseButton", "displayText": "GÖZAT", "foreground": "#FFFFF2D8", "fontFamily": "Segoe UI Semibold", "fontSize": 10.5 },
+      { "elementKey": "InstallPathText", "displayText": "KURULUM YOLU", "foreground": "#FFF8E8C6", "fontFamily": "Segoe UI Semibold", "fontSize": 12 },
+      { "elementKey": "ProgressPercentText", "displayText": "100%", "foreground": "#FFFFD793", "fontFamily": "Segoe UI Bold", "fontSize": 12 },
+      { "elementKey": "CurrentFileText", "displayText": "GEÇERLİ DOSYA", "foreground": "#FFF8E8C6", "fontFamily": "Segoe UI Semibold", "fontSize": 12 }
+    ]
+  }
+}

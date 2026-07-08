@@ -1,0 +1,53 @@
+{
+  "name": "Epic Fantasy",
+  "description": "Büyülü atmosfer, yumuşak geçişler ve dengeli görsel yoğunluk.",
+  "version": "1.1",
+  "slideEffect": "Fade",
+  "componentMode": "Full",
+  "gaming": {
+    "themeName": "Epic Fantasy",
+    "dynamicBackground": {
+      "enableVideoBackground": false,
+      "videoPath": "",
+      "enableParallax": true,
+      "parallaxStrength": 5
+    },
+    "particles": {
+      "enabled": true,
+      "preset": "FantasyDust",
+      "density": 70
+    },
+    "audio": {
+      "enableUiSound": true,
+      "hoverSoundPath": "",
+      "clickSoundPath": "",
+      "completeSoundPath": ""
+    },
+    "hardwareRequirement": {
+      "enabled": false,
+      "minCpuLogicalCores": 4,
+      "minRamGb": 8,
+      "minGpuDedicatedMb": 2048
+    },
+    "miniGame": {
+      "enabled": false,
+      "startPercent": 10,
+      "endPercent": 90,
+      "gameType": "Flappy"
+    },
+    "discordPresence": {
+      "enabled": false,
+      "applicationId": "",
+      "pluginPath": "",
+      "statusTemplate": "{PackageName} kuruluyor (%{Progress})"
+    },
+    "elementCustomizations": [
+      { "elementKey": "StartButton", "displayText": "BAŞLAT", "foreground": "#FFFFFFFF", "fontFamily": "Segoe UI Semibold", "fontSize": 13 },
+      { "elementKey": "CancelButton", "displayText": "İPTAL", "foreground": "#FFF8E9FF", "fontFamily": "Segoe UI", "fontSize": 12 },
+      { "elementKey": "BrowseButton", "displayText": "GÖZAT", "foreground": "#FFFFFFFF", "fontFamily": "Segoe UI", "fontSize": 11 },
+      { "elementKey": "InstallPathText", "displayText": "KURULUM YOLU", "foreground": "#FFF7E8FF", "fontFamily": "Segoe UI Semibold", "fontSize": 12 },
+      { "elementKey": "ProgressPercentText", "displayText": "100%", "foreground": "#FFF0D8FF", "fontFamily": "Segoe UI Bold", "fontSize": 12 },
+      { "elementKey": "CurrentFileText", "displayText": "GEÇERLİ DOSYA", "foreground": "#FFEEDFFF", "fontFamily": "Segoe UI Semibold", "fontSize": 12 }
+    ]
+  }
+}

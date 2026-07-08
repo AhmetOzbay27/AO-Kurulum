@@ -1,0 +1,53 @@
+{
+  "name": "Retro Terminal",
+  "description": "CRT terminal hissi veren yeşil tonlu retro tema.",
+  "version": "1.0",
+  "slideEffect": "None",
+  "componentMode": "Full",
+  "gaming": {
+    "themeName": "Retro Terminal",
+    "dynamicBackground": {
+      "enableVideoBackground": false,
+      "videoPath": "",
+      "enableParallax": false,
+      "parallaxStrength": 2
+    },
+    "particles": {
+      "enabled": true,
+      "preset": "CyberCodeRain",
+      "density": 55
+    },
+    "audio": {
+      "enableUiSound": false,
+      "hoverSoundPath": "",
+      "clickSoundPath": "",
+      "completeSoundPath": ""
+    },
+    "hardwareRequirement": {
+      "enabled": false,
+      "minCpuLogicalCores": 2,
+      "minRamGb": 4,
+      "minGpuDedicatedMb": 1024
+    },
+    "miniGame": {
+      "enabled": false,
+      "startPercent": 10,
+      "endPercent": 90,
+      "gameType": "Flappy"
+    },
+    "discordPresence": {
+      "enabled": false,
+      "applicationId": "",
+      "pluginPath": "",
+      "statusTemplate": "{PackageName} kuruluyor (%{Progress})"
+    },
+    "elementCustomizations": [
+      { "elementKey": "StartButton", "displayText": "BAŞLAT", "foreground": "#FFE7FFE7", "fontFamily": "Consolas", "fontSize": 13 },
+      { "elementKey": "CancelButton", "displayText": "İPTAL", "foreground": "#FFE7FFE7", "fontFamily": "Consolas", "fontSize": 12 },
+      { "elementKey": "BrowseButton", "displayText": "GÖZAT", "foreground": "#FFE7FFE7", "fontFamily": "Consolas", "fontSize": 10.5 },
+      { "elementKey": "InstallPathText", "displayText": "KURULUM YOLU", "foreground": "#FFD8FFD6", "fontFamily": "Consolas", "fontSize": 12 },
+      { "elementKey": "ProgressPercentText", "displayText": "100%", "foreground": "#FF8CFF82", "fontFamily": "Consolas", "fontSize": 12 },
+      { "elementKey": "CurrentFileText", "displayText": "GEÇERLİ DOSYA", "foreground": "#FFD8FFD6", "fontFamily": "Consolas", "fontSize": 11.5 }
+    ]
+  }
+}

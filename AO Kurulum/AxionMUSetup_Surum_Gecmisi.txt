@@ -1,0 +1,48 @@
+
+Axion MU Kurulum Projesi - Sürüm Geçmişi
+========================================
+
+📁 Proje Adı: AxionMUSetup
+📅 Tarih: 2025-07-03
+
+----------------------------------------
+🔹 Sürüm 1.0 - İlk Kurulum
+- Temel WPF kurulum arayüzü oluşturuldu (MainWindow.xaml / MainWindow.xaml.cs)
+- Gömülü arka plan müziği eklendi (.wav stream ile)
+- Kullanıcının kurulum klasörü seçebilmesi sağlandı
+- ZIP çıkarma işlemi, ilerleme çubuğu ve dosya ismi listesi ile tamamlandı
+- Kurulum sonrası Axion Mu.exe başlatılıyor
+
+----------------------------------------
+🔹 Sürüm 1.1 - Kısayol Oluşturma
+- Masaüstüne “Axion Mu.lnk” kısayolu oluşturulması eklendi
+- IWshRuntimeLibrary ile Axion Mu.exe’ye yönlendirme sağlandı
+
+----------------------------------------
+🔹 Sürüm 1.2 - Kurulum Tamamlandı Ekranı
+- Kurulum tamamlandığında görünen panel eklendi
+- Arayüzde hizalama ve görsel düzenlemeler yapıldı
+
+----------------------------------------
+🔹 Sürüm 1.3 - İngilizce Dil Desteği
+- Tüm arayüz ve mesajlar İngilizceye çevrildi
+- MainWindow.xaml ve MainWindow.xaml.cs tamamen İngilizceleştirildi
+
+----------------------------------------
+🔹 Sürüm 1.4 - Kaldırıcı (Uninstaller) Entegrasyonu
+- Uninstaller_English.cs adında ayrı bir console uygulaması oluşturuldu
+- Kurulum klasörünü ve masaüstü kısayolunu silme özelliği eklendi
+- Uninstall.exe olarak derlenip AxionMU.zip içine gömüldü
+
+----------------------------------------
+🔹 Sürüm 1.5 - Yönetici İzni (Administrator) Yetkisi
+- app.manifest dosyası eklendi
+- Kurulum uygulaması artık otomatik olarak yönetici izniyle çalışıyor
+- C:\Program Files (x86) dizinine yazma yetkisi sağlandı
+
+----------------------------------------
+🧩 Planlanan İsteğe Bağlı Özellikler:
+- Denetim Masası > Program Ekle/Kaldır kaydı (registry)
+- WPF arayüzünün tam görsel teması
+- Dil değiştirme veya çok dilli destek
+
